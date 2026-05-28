@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Birthday | Lakshay</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-y:auto;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    background:#050816;
+    position:relative;
+    color:white;
+}
+
+/* Animated Background */
+body::before{
+    content:'';
+    position:absolute;
+    width:700px;
+    height:700px;
+    background:radial-gradient(circle,#ffcc70 0%,transparent 70%);
+    top:-250px;
+    left:-150px;
+    opacity:0.18;
+    animation:float 6s ease-in-out infinite alternate;
+}
+
+body::after{
+    content:'';
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#7d5fff 0%,transparent 70%);
+    bottom:-250px;
+    right:-120px;
+    opacity:0.2;
+    animation:float2 8s ease-in-out infinite alternate;
+}
+
+.container{
+    margin:60px 0;
+    width:90%;
+    max-width:900px;
+    padding:60px;
+    border-radius:35px;
+    background:rgba(255,255,255,0.07);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,0.15);
+    box-shadow:0 0 50px rgba(0,0,0,0.6);
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.small-text{
+    color:#d4af37;
+    letter-spacing:6px;
+    font-size:14px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+h1{
+    font-size:85px;
+    font-weight:700;
+    line-height:1.1;
+    background:linear-gradient(to right,#ffffff,#d4af37,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    text-shadow:0 0 30px rgba(255,255,255,0.15);
+}
+
+.name{
+    font-size:55px;
+    margin-top:15px;
+    color:#d4af37;
+    font-weight:600;
+}
+
+.description{
+    margin-top:30px;
+    font-size:20px;
+    color:#dddddd;
+    line-height:1.9;
+}
+
+.card{
+    margin-top:45px;
+    padding:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.12);
+    box-shadow:0 0 30px rgba(255,255,255,0.06);
+}
+
+.card h2{
+    color:#ffd369;
+    margin-bottom:18px;
+    font-size:34px;
+}
+
+.card p{
+    color:#e8e8e8;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 55px;
+    border-radius:60px;
+    text-decoration:none;
+    background:linear-gradient(135deg,#d4af37,#f7e7a1,#b8860b);
+    color:#111;
+    font-weight:700;
+    font-size:20px;
+    transition:0.4s ease;
+    box-shadow:0 0 30px rgba(212,175,55,0.4);
+}
+
+.btn:hover{
+    transform:translateY(-6px) scale(1.05);
+    box-shadow:0 0 45px rgba(212,175,55,0.8);
+}
+
+.footer{
+    margin-top:35px;
+    color:#9d9d9d;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.gold-line{
+    width:120px;
+    height:4px;
+    margin:25px auto;
+    border-radius:20px;
+    background:linear-gradient(to right,#d4af37,#fff2b2,#d4af37);
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0px);
+    }
+    to{
+        transform:translateY(40px);
+    }
+}
+
+@keyframes float2{
+    from{
+        transform:translateY(0px);
+    }
+    to{
+        transform:translateY(-40px);
+    }
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:35px 25px;
+    }
+
+    h1{
+        font-size:50px;
+    }
+
+    .name{
+        font-size:35px;
+    }
+
+    .description{
+        font-size:16px;
+    }
+
+    .card h2{
+        font-size:25px;
+    }
+
+    .card p{
+        font-size:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="small-text">Luxury Birthday Celebration</div>
+
+    <h1>Happy Birthday</h1>
+
+    <div class="gold-line"></div>
+
+    <div class="name">Lakshay ✨</div>
+
+    <p class="description">
+        Today is all about celebrating an incredible person.
+        May your life be filled with luxury, happiness, success,
+        unforgettable memories, and endless achievements.
+    </p>
+
+    <div class="card">
+        <h2>Special Message 💖</h2>
+
+        <p>
+            Dear Lakshay,<br><br>
+            You are truly special and deserve the very best in life.
+            Keep smiling, keep growing, and never stop chasing greatness.
+            Your future is bright, powerful, and full of success. 🚀
+        </p>
+    </div>
+
+    <a href="#" class="btn">Celebrate Your Special Day 🎂</a>
+
+    <div style="margin-top:60px;">
+
+    <h2 style="font-size:38px;color:#d4af37;margin-bottom:20px;">Why Today Is Special ✨</h2>
+
+    <p style="font-size:18px;line-height:2;color:#dcdcdc;">
+        Birthdays are not just about growing older — they are about celebrating memories,
+        achievements, friendships, dreams, and the beautiful journey ahead.
+        Today is a reminder that you are important, appreciated, and deeply valued by the people around you.
+    </p>
+
+</div>
+
+<div class="card" style="margin-top:50px;">
+
+    <h2>Memories & Dreams 🌟</h2>
+
+    <p>
+        Every smile you shared, every challenge you conquered,
+        and every dream you continue to chase makes your story inspiring.
+        May this new chapter bring even more happiness, success,
+        adventures, and unforgettable moments into your life.
+    </p>
+
+</div>
+
+<div style="margin-top:60px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;">
+
+    <div style="padding:30px;border-radius:20px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);">
+        <h3 style="color:#ffd369;font-size:28px;">🎉 Happiness</h3>
+        <p style="margin-top:15px;color:#ddd;line-height:1.8;">
+            May your life always stay filled with positivity and beautiful smiles.
+        </p>
+    </div>
+
+    <div style="padding:30px;border-radius:20px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);">
+        <h3 style="color:#ffd369;font-size:28px;">🚀 Success</h3>
+        <p style="margin-top:15px;color:#ddd;line-height:1.8;">
+            Wishing you massive success and achievements in everything you do.
+        </p>
+    </div>
+
+    <div style="padding:30px;border-radius:20px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);">
+        <h3 style="color:#ffd369;font-size:28px;">💖 Friendship</h3>
+        <p style="margin-top:15px;color:#ddd;line-height:1.8;">
+            Thank you for being such an amazing and unforgettable friend.
+        </p>
+    </div>
+
+</div>
+
+<div style="margin-top:70px;">
+
+    <h2 style="font-size:40px;color:#d4af37;">One More Wish 🎂</h2>
+
+    <p style="margin-top:25px;font-size:18px;line-height:2;color:#dcdcdc;">
+        May this birthday open doors to new opportunities,
+        stronger relationships, unforgettable experiences,
+        and a future brighter than ever before.
+        Keep shining and keep being amazing, Lakshay ✨
+    </p>
+
+</div>
+
+<div class="footer">
+        Crafted with ❤️ exclusively for Lakshay
+</div>
+
+</div>
+
+</body>
+</html>
